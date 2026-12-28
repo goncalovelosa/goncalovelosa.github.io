@@ -13,7 +13,6 @@ Read that twice. The CEO of Microsoft AI, on stage, selling a product, said the 
 
 Quality did not degrade. It got a price list.
 
-![A brass magnifying glass resting on a smooth blank sheet of paper on a dark wooden desk, lit by a single spotlight.](./mai-code-2-commodity-tier/images/VISUAL_1_cover_1.png)
 
 *The number everyone quoted is the headline. The number that matters is the footnote.*
 

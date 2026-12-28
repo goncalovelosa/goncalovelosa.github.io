@@ -14,7 +14,6 @@ But 96% of those developers don't fully trust the AI output. Only 48% always ver
 
 This is the shape of the problem. AI helps you write code faster. It also makes someone else's job harder. Right now, almost no organisation can tell the difference.
 
-![Two construction hard hats on a dark charcoal desk — bright safety orange hat under spotlight, faded grey-blue hat in shadow with a worn clipboard](./ai-two-tier-engineering-economy/images/visual-1-cover.png)
 *The visible work gets the spotlight. The invisible work doesn't even register on the dashboard.*
 
 ## The numbers nobody tracks
