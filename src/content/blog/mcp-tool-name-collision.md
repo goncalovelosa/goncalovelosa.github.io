@@ -9,7 +9,6 @@ heroImage: "./mcp-tool-name-collision/images/VISUAL_1_cover_1.png"
 
 I count 51 tools in the agent I am writing this in: its own core, a browser plugin, and two MCP servers. Five carry "search" in their name. Four bare names exist twice, `read_resource`, `get_prompt`, `list_prompts`, `list_resources`, and every duplicate sits between the same two servers. Nothing collides, because my client prefixes each MCP tool with its server: `mcp__context7__read_resource` and `mcp__thoughtbox__read_resource` never meet. When I audited my context overhead earlier this year, the tool schemas cost about 18,000 tokens per session. The names were the cheap part. I did not know how cheap until this month's census.
 
-![A dark slate wall of identical brass keyholes in a grid, with one glowing amber key suspended in front of them.](./mcp-tool-name-collision/images/VISUAL_1_cover_1.png)
 
 *Same key for every door. Nothing on the wall tells them apart.*
 
