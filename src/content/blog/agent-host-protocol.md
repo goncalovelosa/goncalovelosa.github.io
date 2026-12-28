@@ -11,7 +11,6 @@ At any given moment I am running three coding agents. One lives in a terminal, o
 
 On Tuesday, November 17, the GitHub engineering blog published a retrospective called "Building the Agent Host Protocol for sessions that continue across devices." Retrospective is the right word: the repo dates to March and the spec hit 1.0 in early October. The authors are Connor Peet and Rob Lourens, two Principal Engineers from the VS Code team. The post describes the Agent Host Protocol, AHP: an MIT-licensed, JSON-RPC specification that lets agent sessions continue across clients. Start a session in the Copilot app, approve a tool call from your phone, review the diff in VS Code, let a cloud agent land the pull request. Same session the whole way. The post includes that exact day-in-the-life, timestamped: 9:02 AM to 11:32 AM, four surfaces, one session.
 
-![A single brass key hovering above a row of five different antique lock faces set into dark walnut wood, lit by one warm spotlight.](./agent-host-protocol/images/VISUAL_1_cover_1.png)
 
 *One session, many clients. The lock faces change; the key does not.*
 

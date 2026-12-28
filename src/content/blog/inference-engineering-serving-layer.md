@@ -13,7 +13,6 @@ November handed me two things on the same day: a name and a price war to attach 
 
 On November 17, 2026, The Pragmatic Engineer published "Inference engineering for software engineers," by Gergely Orosz and Ivan Klaric. The subtitle asks the question of the moment: "When is the right time to drop APIs provided by the frontier AI labs, and what about choosing models & providers, caching, dedicated GPUs, KV cache concerns, and more?" The same day, OpenAI shipped GPT-6.2 Astra at input and output prices 20% under GPT-6 Astra's, with a 60% cached-input cut, and Microsoft launched MAI Code 2 advertising "96% of Claude Opus 5.5's performance at just 5% of the cost." Pricing and discipline collided on a Tuesday. That collision is the whole story.
 
-![A brass balance scale on dark walnut: the left pan holds one tiny glowing amber cube, the right pan a tall stack of glowing cubes.](./inference-engineering-serving-layer/images/VISUAL_1_cover_1.png)
 
 *The prompt sits on the left. The serving decisions outweigh it.*
 
