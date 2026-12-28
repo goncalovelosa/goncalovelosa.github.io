@@ -9,7 +9,6 @@ heroImage: "./agent-share-of-merged-code/images/VISUAL_1_cover_1.png"
 
 Boris Cherny created Claude Code. On December 21 he wrote, "Today it's nearly 100%, and I haven't written a line by hand in over a year." I run agents on everything I build, so I counted what they wrote for me. Across four personal repositories, 66% of the commits that reached the default branch this year carry an agent's name or trailer. Across the seven work repositories I have checked out, the same count gives 14.5%. Add one bot account that signs nothing and it is 40%. One method, three numbers, and none of them is nearly 100%.
 
-![A brass balance scale on a dark slate table, a tall stack of glowing amber cards on the left pan, a few brass weights on the right, the beam level.](./agent-share-of-merged-code/images/VISUAL_1_cover_1.png)
 
 *The claim is tall. The weights are few. The beam is level.*
 
